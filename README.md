@@ -125,3 +125,25 @@ This project was developed for educational and research purposes to study task s
 The Genetic Algorithm performs actual cloudlet-to-VM assignment before execution.
 
 The Round Robin implementation is intended to demonstrate and evaluate broker-level scheduling behavior and should not be interpreted as a full implementation of CloudSim's internal preemptive scheduling mechanism.
+
+---
+
+# CloudSim Custom Task Scheduler
+
+Custom task scheduling broker developed for CloudSim 3.0.3.
+
+## Prerequisites
+- Java JDK 8 or higher
+- [CloudSim 3.0.3](https://github.com/Cloudbus/cloudsim/releases/tag/cloudsim-3.0.3)
+
+## How to Run
+
+1. **Download CloudSim:**
+   Download and extract CloudSim 3.0.3 from the link above.
+
+2. **Add Custom Files:**
+   Copy the `.java` files from the `src/` directory of this repo into your CloudSim project under:
+   `examples/org/cloudbus/cloudsim/examples/`
+
+3. **Execute:**
+   Open the project in VS Code or Eclipse, ensure the CloudSim `jars/` are on your classpath, and run `CustomSimulationRunner.java`.
