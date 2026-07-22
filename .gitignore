@@ -1,0 +1,20 @@
+# Compiled Java output
+bin/
+classes/
+*.class
+
+# IDE and Editor settings
+.vscode/
+.settings/
+
+# Eclipse project files (uncomment if you want to ignore them)
+# .classpath
+# .project
+
+# Maven / Build artifacts
+target/
+*.log
+
+# OS-generated files
+.DS_Store
+Thumbs.db
